@@ -1,13 +1,17 @@
-IT Learning Journal
+# IT Learning Journal
 
--About this repository
+## About this repository
 This repository is my personal learning journal as I start my journey in IT and system engineering.  
 I use it to document what I learn, what I practice, and what problems I run into.
 
 ---
 
--Goal
+## Current Level
+I am a complete beginner in IT. I currently have no professional experience in system engineering or networking. I am learning everything from the basics.
 
+---
+
+## Goal
 My goal is to build strong foundations before starting my System Engineering MBO 4 study. This includes:
 
 - Windows system administration
@@ -20,16 +24,22 @@ After completing my MBO 4 System Engineering diploma, I want to continue to HBO 
 
 ---
 
--What I am currently doing
-I am learning step-by-step by:
-- Practicing basic Windows system tools
-- Learning networking concepts (IP, DNS, routers)
-- Setting up a virtual machine for Linux practice
-- Documenting everything I try and learn
+## What I am currently doing
+I am currently starting with the basics:
+
+- Learning how Windows system tools work
+- Trying to understand basic networking concepts (IP, DNS, routers)
+- Setting up my first Linux virtual machine
+- Learning how to use GitHub to document my progress
 
 ---
 
--Structure of this repo
+## Mistakes & notes
+I expect to make mistakes and misunderstand things while learning. I will document them here so I can track my progress and improve over time.
+
+---
+
+## Structure of this repo
 Each folder contains notes and practice from a specific topic:
 
 - `01-windows-basics/` → Windows system and PC basics
@@ -40,7 +50,7 @@ Each folder contains notes and practice from a specific topic:
 
 ---
 
--Rules I follow
+## Rules I follow
 - I don’t copy theory without understanding it
 - I document what I actually practice
 - I keep notes short and practical
@@ -48,7 +58,7 @@ Each folder contains notes and practice from a specific topic:
 
 ---
 
--Progress tracking
-I will update this repository regularly as I learn new concepts and skills.
+## Progress tracking
+I will update this repo every time I learn new concepts and skills.
 
-Start date: 05/06/2026
+**Start date: 05/06/2026**
