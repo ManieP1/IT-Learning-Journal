@@ -63,7 +63,7 @@ I’m starting to understand that everything in networking is just devices findi
 ---
 
 ## Mistakes / confusion I had
-- I initially thought websites have their own unique ports (they don’t)
+- I initially thought websites have their own unique port (which they dont)
 - I thought DNS also sends data (it only translates names into IPs)
 
 ---
